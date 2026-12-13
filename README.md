@@ -102,7 +102,14 @@ orca plugin install ./ning-orca-themes
 ## 验证
 
 - `orca plugin validate . --json` → `valid: true`，`needsApproval: false`，`grants.execution: data`，无 capabilities。
-- 已在 Orca 1.4.309 实机安装、启用。真实窗口截图见交付说明。
+- 在 Orca 1.4.309 上，经 **Git URL 端到端安装**：`orca plugin install https://github.com/jonjlhuang-blip/ning-orca-themes` → 安装为 `jonjlhuang-blip.ning-orca-themes@1.0.0`（commit `246a246`），`content-only`、`data`、已启用。
+- 安装后渲染 id 注册为 `plugin:jonjlhuang-blip.ning-orca-themes/crimson-logic-33` 与 `…/sunny-resonance-77`。
+- `docs/shots/preview-33.png`、`preview-77.png` 与 `compare.png` 是**按主题 JSON 真实色值渲染的 Token 精确样张**（含 rail、活动/非活动 Session、Tab、Chat、代码、Diff、命令面板、ANSI 终端），用于整体视觉评审。
+
+### 已知限制
+
+- 插件主题的**实机窗口截图**无法在后台无头捕获：Orca 的 `plugin shot --theme` 只强制内置 light/dark，不会绘制插件主题；要截插件主题必须把插件设为当前活动主题、让 Orca 轮询器可见，这会改变正在使用的窗口配色。为避免打断当次使用中的会话，本次以精确样张交付；实机截图可在窗口空闲时补拍。
+- 颜色预览与对比度基于色值静态核算；实际渲染受系统字体平滑与显示器色彩管理影响。
 
 ---
 
