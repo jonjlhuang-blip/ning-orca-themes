@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "ning-orca-themes",
   "name": "Ning Themes for Orca",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "execution": "data",
   "description": "Two member-identity Orca themes: 33 Crimson Logic (dark, wine x deep indigo x cool silver) and 77 Sunny Resonance (light, cream x mint x mandarin). Data-only: no code, no permissions.",
   "license": "MIT",
