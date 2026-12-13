@@ -1,0 +1,40 @@
+{
+  "manifestVersion": 2,
+  "id": "ning-orca-themes",
+  "name": "Ning Themes for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Two member-identity Orca themes: 33 Crimson Logic (dark, wine x deep indigo x cool silver) and 77 Sunny Resonance (light, cream x mint x mandarin). Data-only: no code, no permissions.",
+  "license": "MIT",
+  "repository": "https://github.com/jonjlhuang-blip/ning-orca-themes",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "crimson-logic-33",
+        "title": "33 · Crimson Logic",
+        "path": "themes/crimson-logic-33.json"
+      },
+      {
+        "id": "sunny-resonance-77",
+        "title": "77 · Sunny Resonance",
+        "path": "themes/sunny-resonance-77.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "crimson-logic-33",
+        "title": "33 · Crimson Logic Terminal",
+        "path": "terminal/crimson-logic-33.json"
+      },
+      {
+        "id": "sunny-resonance-77",
+        "title": "77 · Sunny Resonance Terminal",
+        "path": "terminal/sunny-resonance-77.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
