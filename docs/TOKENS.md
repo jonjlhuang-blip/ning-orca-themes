@@ -1,336 +1,819 @@
-# 颜色与 Token 参考
+# 六套配色 · sRGB
 
-两套主题的完整 Token 与终端 ANSI 色值。所有色值为 6 位十六进制，可直接复用到其它个人工具。整体观感见 `docs/shots/compare.png`。
+按顺序列出应用、语法和终端色值。
 
-## 33 · Crimson Logic（深色）
+## 宁宁 · 雾蓝
 
-- 文件：`themes/crimson-logic-33.json`, `terminal/crimson-logic-33.json`
-- `base`: **dark**
-- `--background`: `#1C212C`
+正文 / 底色 7.00:1，次级 / 底色 5.54:1。
 
-### Core
-
-| Token | 色值 |
+| Token | Hex |
 |---|---|
-| `--background` | `#1C212C` |
-| `--editor-surface` | `#1C212C` |
-| `--foreground` | `#D4D8E2` |
-| `--card` | `#232A38` |
-| `--card-foreground` | `#E2E5ED` |
-| `--popover` | `#272E3C` |
-| `--popover-foreground` | `#E2E5ED` |
-| `--primary` | `#A24A5D` |
-| `--primary-foreground` | `#F6ECEE` |
-| `--secondary` | `#252B38` |
-| `--secondary-foreground` | `#D5DAE4` |
-| `--muted` | `#242A36` |
-| `--muted-foreground` | `#97A1B3` |
-| `--accent` | `#3B2E39` |
-| `--accent-foreground` | `#EAE4E9` |
-| `--border` | `#303746` |
-| `--floating-border` | `#3A4354` |
-| `--menu-separator` | `#262D3A` |
-| `--input` | `#232A38` |
-| `--ring` | `#C46B80` |
-| `--text-link` | `#BD8798` |
-| `--theme-accent-foreground` | `#F6ECEE` |
-| `--editor-selection` | `#453440` |
+| `--background` | `#EFF2F4` |
+| `--editor-surface` | `#EFF2F4` |
+| `--foreground` | `#445364` |
+| `--card` | `#F6F8F9` |
+| `--card-foreground` | `#445364` |
+| `--popover` | `#F6F8F9` |
+| `--popover-foreground` | `#445364` |
+| `--primary` | `#506D88` |
+| `--primary-foreground` | `#F6F8F9` |
+| `--secondary` | `#F6F8F9` |
+| `--secondary-foreground` | `#445364` |
+| `--muted` | `#DFE6EC` |
+| `--muted-foreground` | `#56626F` |
+| `--accent` | `#D2E0EB` |
+| `--accent-foreground` | `#3A4755` |
+| `--border` | `#C3CCD4` |
+| `--floating-border` | `#C3CCD4` |
+| `--menu-separator` | `#C3CCD4` |
+| `--input` | `#F6F8F9` |
+| `--ring` | `#506D88` |
+| `--chart-1` | `#506D88` |
+| `--chart-2` | `#675887` |
+| `--chart-3` | `#815728` |
+| `--chart-4` | `#38685F` |
+| `--chart-5` | `#56626F` |
+| `--sidebar` | `#DFE6EC` |
+| `--sidebar-foreground` | `#445364` |
+| `--sidebar-primary` | `#506D88` |
+| `--sidebar-primary-foreground` | `#F6F8F9` |
+| `--sidebar-accent` | `#D2E0EB` |
+| `--sidebar-accent-foreground` | `#3A4755` |
+| `--sidebar-border` | `#C3CCD4` |
+| `--sidebar-ring` | `#506D88` |
+| `--worktree-sidebar` | `#DFE6EC` |
+| `--worktree-sidebar-foreground` | `#445364` |
+| `--worktree-sidebar-accent` | `#D2E0EB` |
+| `--worktree-sidebar-accent-foreground` | `#3A4755` |
+| `--worktree-sidebar-border` | `#C3CCD4` |
+| `--worktree-sidebar-section-divider` | `#C3CCD4` |
+| `--worktree-sidebar-ring` | `#506D88` |
+| `--worktree-sidebar-active` | `#D2E0EB` |
+| `--worktree-sidebar-active-border` | `#506D88` |
+| `--host-badge` | `#E0EAF0` |
+| `--host-badge-foreground` | `#4E6B85` |
+| `--tab-bar` | `#DFE6EC` |
+| `--tab-active` | `#EFF2F4` |
+| `--tab-active-foreground` | `#405F80` |
+| `--split-divider` | `#C3CCD4` |
+| `--split-divider-hover` | `#506D88` |
+| `--chat-user-message` | `#E0EAF0` |
+| `--chat-bold-foreground` | `#3A4755` |
+| `--chat-muted-foreground` | `#56626F` |
+| `--chat-inline-code` | `#E0EAF0` |
+| `--chat-inline-code-foreground` | `#405F80` |
+| `--chat-inline-code-border` | `#C3CCD4` |
+| `--chat-code-block` | `#DFE6EC` |
+| `--chat-selection` | `#D2E0EB` |
+| `--chat-selection-foreground` | `#3A4755` |
+| `--text-link` | `#405F80` |
+| `--theme-accent-foreground` | `#F6F8F9` |
+| `--editor-selection` | `#D2E0EB` |
+| `--diff-added` | `#356950` |
+| `--diff-added-background` | `#DEE6E5` |
+| `--diff-added-emphasis` | `#CED9D6` |
+| `--diff-added-gutter` | `#356950` |
+| `--diff-removed` | `#A34850` |
+| `--diff-removed-background` | `#E8E3E5` |
+| `--diff-removed-emphasis` | `#E1D3D6` |
+| `--diff-removed-gutter` | `#A34850` |
+| `--git-decoration-added` | `#356950` |
+| `--git-decoration-modified` | `#865B20` |
+| `--git-decoration-deleted` | `#A34850` |
+| `--git-decoration-renamed` | `#416692` |
+| `--git-decoration-untracked` | `#356950` |
+| `--git-decoration-copied` | `#785684` |
+| `--git-decoration-ignored` | `#56626F` |
+| `--tab-inactive` | `#DFE6EC` |
+| `--tab-inactive-foreground` | `#56626F` |
+| `comment` | `#56626F` |
+| `keyword` | `#405F80` |
+| `constant.language` | `#815728` |
+| `string` | `#38685F` |
+| `string.regexp` | `#3F638E` |
+| `entity.name.function` | `#675887` |
+| `entity.name.type` | `#775583` |
+| `entity.name.tag` | `#405F80` |
+| `variable` | `#445364` |
+| `keyword.operator` | `#56626F` |
+| `invalid` | `#9C454D` |
+| `invalid.deprecated` | `#83591F` |
+| `markup.heading` | `#405F80` |
+| `markup.bold` | `#3A4755` |
+| `markup.italic` | `#445364` |
+| `markup.underline.link` | `#405F80` |
+| `markup.inserted` | `#356950` |
+| `markup.deleted` | `#9C454D` |
+| `markup.changed` | `#83591F` |
+| `markup.quote` | `#56626F` |
+| `markup.list` | `#405F80` |
+| `markup.table` | `#445364` |
+| `meta.separator` | `#56626F` |
+| `token.info-token` | `#3F638E` |
+| `token.warn-token` | `#83591F` |
+| `token.error-token` | `#9C454D` |
+| `token.debug-token` | `#775583` |
+| `support.type.property-name.json` | `#675887` |
+| `background` | `#EFF2F4` |
+| `foreground` | `#445364` |
+| `cursor` | `#506D88` |
+| `cursorAccent` | `#EFF2F4` |
+| `selectionBackground` | `#D2E0EB` |
+| `selectionForeground` | `#3A4755` |
+| `black` | `#56626F` |
+| `red` | `#A34850` |
+| `green` | `#356950` |
+| `yellow` | `#865B20` |
+| `blue` | `#416692` |
+| `magenta` | `#785684` |
+| `cyan` | `#2F6B73` |
+| `white` | `#445364` |
+| `brightBlack` | `#4A545F` |
+| `brightRed` | `#8C3E45` |
+| `brightGreen` | `#2E5A45` |
+| `brightYellow` | `#734E1C` |
+| `brightBlue` | `#38587E` |
+| `brightMagenta` | `#674A72` |
+| `brightCyan` | `#285C63` |
+| `brightWhite` | `#3A4756` |
+| `bold` | `#3A4755` |
 
-### Sidebar
+## 绯 · 绛霞
 
-| Token | 色值 |
+正文 / 底色 7.85:1，次级 / 底色 6.36:1。
+
+| Token | Hex |
 |---|---|
-| `--sidebar` | `#191E28` |
-| `--sidebar-foreground` | `#C3C9D6` |
-| `--sidebar-primary` | `#A24A5D` |
-| `--sidebar-primary-foreground` | `#F6ECEE` |
-| `--sidebar-accent` | `#3A2D37` |
-| `--sidebar-accent-foreground` | `#EFE7EB` |
-| `--sidebar-border` | `#2A3140` |
-| `--sidebar-ring` | `#C46B80` |
+| `--background` | `#40343F` |
+| `--editor-surface` | `#40343F` |
+| `--foreground` | `#E0CFCE` |
+| `--card` | `#493B46` |
+| `--card-foreground` | `#E0CFCE` |
+| `--popover` | `#493B46` |
+| `--popover-foreground` | `#E0CFCE` |
+| `--primary` | `#EBA78D` |
+| `--primary-foreground` | `#382E39` |
+| `--secondary` | `#493B46` |
+| `--secondary-foreground` | `#E0CFCE` |
+| `--muted` | `#382E39` |
+| `--muted-foreground` | `#CBBAC0` |
+| `--accent` | `#644450` |
+| `--accent-foreground` | `#E5D6D5` |
+| `--border` | `#564B54` |
+| `--floating-border` | `#564B54` |
+| `--menu-separator` | `#564B54` |
+| `--input` | `#493B46` |
+| `--ring` | `#EBA78D` |
+| `--chart-1` | `#EBA78D` |
+| `--chart-2` | `#D4B5E6` |
+| `--chart-3` | `#EBC590` |
+| `--chart-4` | `#B3D7BD` |
+| `--chart-5` | `#CBBAC0` |
+| `--sidebar` | `#382E39` |
+| `--sidebar-foreground` | `#E0CFCE` |
+| `--sidebar-primary` | `#EBA78D` |
+| `--sidebar-primary-foreground` | `#382E39` |
+| `--sidebar-accent` | `#644450` |
+| `--sidebar-accent-foreground` | `#E5D6D5` |
+| `--sidebar-border` | `#564B54` |
+| `--sidebar-ring` | `#EBA78D` |
+| `--worktree-sidebar` | `#382E39` |
+| `--worktree-sidebar-foreground` | `#E0CFCE` |
+| `--worktree-sidebar-accent` | `#644450` |
+| `--worktree-sidebar-accent-foreground` | `#E5D6D5` |
+| `--worktree-sidebar-border` | `#564B54` |
+| `--worktree-sidebar-section-divider` | `#564B54` |
+| `--worktree-sidebar-ring` | `#EBA78D` |
+| `--worktree-sidebar-active` | `#644450` |
+| `--worktree-sidebar-active-border` | `#EBA78D` |
+| `--host-badge` | `#583F49` |
+| `--host-badge-foreground` | `#EBA78D` |
+| `--tab-bar` | `#382E39` |
+| `--tab-active` | `#40343F` |
+| `--tab-active-foreground` | `#F1B29C` |
+| `--split-divider` | `#564B54` |
+| `--split-divider-hover` | `#EBA78D` |
+| `--chat-user-message` | `#583F49` |
+| `--chat-bold-foreground` | `#E5D6D5` |
+| `--chat-muted-foreground` | `#CBBAC0` |
+| `--chat-inline-code` | `#583F49` |
+| `--chat-inline-code-foreground` | `#F1B29C` |
+| `--chat-inline-code-border` | `#564B54` |
+| `--chat-code-block` | `#382E39` |
+| `--chat-selection` | `#644450` |
+| `--chat-selection-foreground` | `#E5D6D5` |
+| `--text-link` | `#F1B29C` |
+| `--theme-accent-foreground` | `#382E39` |
+| `--editor-selection` | `#644450` |
+| `--diff-added` | `#A4D4B2` |
+| `--diff-added-background` | `#494249` |
+| `--diff-added-emphasis` | `#525154` |
+| `--diff-added-gutter` | `#A4D4B2` |
+| `--diff-removed` | `#F6AAA0` |
+| `--diff-removed-background` | `#503F48` |
+| `--diff-removed-emphasis` | `#614950` |
+| `--diff-removed-gutter` | `#F6AAA0` |
+| `--git-decoration-added` | `#A4D4B2` |
+| `--git-decoration-modified` | `#E4C38D` |
+| `--git-decoration-deleted` | `#F6AAA0` |
+| `--git-decoration-renamed` | `#A9C8EF` |
+| `--git-decoration-untracked` | `#A4D4B2` |
+| `--git-decoration-copied` | `#D1B4DE` |
+| `--git-decoration-ignored` | `#CBBAC0` |
+| `--tab-inactive` | `#382E39` |
+| `--tab-inactive-foreground` | `#CBBAC0` |
+| `comment` | `#CBBAC0` |
+| `keyword` | `#F1B29C` |
+| `constant.language` | `#EBC590` |
+| `string` | `#B3D7BD` |
+| `string.regexp` | `#A9C8EF` |
+| `entity.name.function` | `#D4B5E6` |
+| `entity.name.type` | `#D1B5DE` |
+| `entity.name.tag` | `#F1B29C` |
+| `variable` | `#E0CFCE` |
+| `keyword.operator` | `#CBBAC0` |
+| `invalid` | `#F6ACA2` |
+| `invalid.deprecated` | `#E4C38D` |
+| `markup.heading` | `#F1B29C` |
+| `markup.bold` | `#E5D6D5` |
+| `markup.italic` | `#E0CFCE` |
+| `markup.underline.link` | `#F1B29C` |
+| `markup.inserted` | `#A4D4B2` |
+| `markup.deleted` | `#F6ACA2` |
+| `markup.changed` | `#E4C38D` |
+| `markup.quote` | `#CBBAC0` |
+| `markup.list` | `#F1B29C` |
+| `markup.table` | `#E0CFCE` |
+| `meta.separator` | `#CBBAC0` |
+| `token.info-token` | `#A9C8EF` |
+| `token.warn-token` | `#E4C38D` |
+| `token.error-token` | `#F6ACA2` |
+| `token.debug-token` | `#D1B5DE` |
+| `support.type.property-name.json` | `#D4B5E6` |
+| `background` | `#40343F` |
+| `foreground` | `#E0CFCE` |
+| `cursor` | `#EBA78D` |
+| `cursorAccent` | `#40343F` |
+| `selectionBackground` | `#644450` |
+| `selectionForeground` | `#E5D6D5` |
+| `black` | `#CBBAC0` |
+| `red` | `#F6AAA0` |
+| `green` | `#A4D4B2` |
+| `yellow` | `#E4C38D` |
+| `blue` | `#A9C8EF` |
+| `magenta` | `#D1B4DE` |
+| `cyan` | `#9DD1D3` |
+| `white` | `#E0CFCE` |
+| `brightBlack` | `#D2C4C9` |
+| `brightRed` | `#F7B6AD` |
+| `brightGreen` | `#B1DABD` |
+| `brightYellow` | `#E8CB9D` |
+| `brightBlue` | `#B5D0F1` |
+| `brightMagenta` | `#D7BEE3` |
+| `brightCyan` | `#ABD7D9` |
+| `brightWhite` | `#E4D6D5` |
+| `bold` | `#E5D6D5` |
 
-### Worktree sidebar
+## 33 · 绯红理性
 
-| Token | 色值 |
+正文 / 底色 8.05:1，次级 / 底色 5.87:1。
+
+| Token | Hex |
 |---|---|
-| `--worktree-sidebar` | `#191E28` |
-| `--worktree-sidebar-foreground` | `#C3C9D6` |
-| `--worktree-sidebar-accent` | `#3A2D37` |
-| `--worktree-sidebar-accent-foreground` | `#EFE7EB` |
-| `--worktree-sidebar-border` | `#2A3140` |
-| `--worktree-sidebar-section-divider` | `#2A3140` |
-| `--worktree-sidebar-ring` | `#C46B80` |
-| `--worktree-sidebar-active` | `#C99FB0` |
-| `--worktree-sidebar-active-border` | `#463342` |
+| `--background` | `#303847` |
+| `--editor-surface` | `#303847` |
+| `--foreground` | `#D0D6DE` |
+| `--card` | `#394151` |
+| `--card-foreground` | `#D0D6DE` |
+| `--popover` | `#394151` |
+| `--popover-foreground` | `#D0D6DE` |
+| `--primary` | `#E09AAD` |
+| `--primary-foreground` | `#293140` |
+| `--secondary` | `#394151` |
+| `--secondary-foreground` | `#D0D6DE` |
+| `--muted` | `#293140` |
+| `--muted-foreground` | `#ACB8C9` |
+| `--accent` | `#5A3C50` |
+| `--accent-foreground` | `#D7DCE3` |
+| `--border` | `#474F5C` |
+| `--floating-border` | `#474F5C` |
+| `--menu-separator` | `#474F5C` |
+| `--input` | `#394151` |
+| `--ring` | `#E09AAD` |
+| `--chart-1` | `#E09AAD` |
+| `--chart-2` | `#B2CBE9` |
+| `--chart-3` | `#E8C695` |
+| `--chart-4` | `#AED4C3` |
+| `--chart-5` | `#ACB8C9` |
+| `--sidebar` | `#293140` |
+| `--sidebar-foreground` | `#D0D6DE` |
+| `--sidebar-primary` | `#E09AAD` |
+| `--sidebar-primary-foreground` | `#293140` |
+| `--sidebar-accent` | `#5A3C50` |
+| `--sidebar-accent-foreground` | `#D7DCE3` |
+| `--sidebar-border` | `#474F5C` |
+| `--sidebar-ring` | `#E09AAD` |
+| `--worktree-sidebar` | `#293140` |
+| `--worktree-sidebar-foreground` | `#D0D6DE` |
+| `--worktree-sidebar-accent` | `#5A3C50` |
+| `--worktree-sidebar-accent-foreground` | `#D7DCE3` |
+| `--worktree-sidebar-border` | `#474F5C` |
+| `--worktree-sidebar-section-divider` | `#474F5C` |
+| `--worktree-sidebar-ring` | `#E09AAD` |
+| `--worktree-sidebar-active` | `#5A3C50` |
+| `--worktree-sidebar-active-border` | `#E09AAD` |
+| `--host-badge` | `#503848` |
+| `--host-badge-foreground` | `#E09AAD` |
+| `--tab-bar` | `#293140` |
+| `--tab-active` | `#303847` |
+| `--tab-active-foreground` | `#EBA9BA` |
+| `--split-divider` | `#474F5C` |
+| `--split-divider-hover` | `#E09AAD` |
+| `--chat-user-message` | `#503848` |
+| `--chat-bold-foreground` | `#D7DCE3` |
+| `--chat-muted-foreground` | `#ACB8C9` |
+| `--chat-inline-code` | `#503848` |
+| `--chat-inline-code-foreground` | `#EBA9BA` |
+| `--chat-inline-code-border` | `#474F5C` |
+| `--chat-code-block` | `#293140` |
+| `--chat-selection` | `#5A3C50` |
+| `--chat-selection-foreground` | `#D7DCE3` |
+| `--text-link` | `#EBA9BA` |
+| `--theme-accent-foreground` | `#293140` |
+| `--editor-selection` | `#5A3C50` |
+| `--diff-added` | `#A4D4B2` |
+| `--diff-added-background` | `#3A4651` |
+| `--diff-added-emphasis` | `#45545A` |
+| `--diff-added-gutter` | `#A4D4B2` |
+| `--diff-removed` | `#F6AAA0` |
+| `--diff-removed-background` | `#42424F` |
+| `--diff-removed-emphasis` | `#544D57` |
+| `--diff-removed-gutter` | `#F6AAA0` |
+| `--git-decoration-added` | `#A4D4B2` |
+| `--git-decoration-modified` | `#E4C38D` |
+| `--git-decoration-deleted` | `#F6AAA0` |
+| `--git-decoration-renamed` | `#A9C8EF` |
+| `--git-decoration-untracked` | `#A4D4B2` |
+| `--git-decoration-copied` | `#D1B4DE` |
+| `--git-decoration-ignored` | `#ACB8C9` |
+| `--tab-inactive` | `#293140` |
+| `--tab-inactive-foreground` | `#ACB8C9` |
+| `comment` | `#ACB8C9` |
+| `keyword` | `#EBA9BA` |
+| `constant.language` | `#E8C695` |
+| `string` | `#AED4C3` |
+| `string.regexp` | `#A9C8EF` |
+| `entity.name.function` | `#B2CBE9` |
+| `entity.name.type` | `#D1B4DE` |
+| `entity.name.tag` | `#EBA9BA` |
+| `variable` | `#D0D6DE` |
+| `keyword.operator` | `#ACB8C9` |
+| `invalid` | `#F6AAA0` |
+| `invalid.deprecated` | `#E4C38D` |
+| `markup.heading` | `#EBA9BA` |
+| `markup.bold` | `#D7DCE3` |
+| `markup.italic` | `#D0D6DE` |
+| `markup.underline.link` | `#EBA9BA` |
+| `markup.inserted` | `#A4D4B2` |
+| `markup.deleted` | `#F6AAA0` |
+| `markup.changed` | `#E4C38D` |
+| `markup.quote` | `#ACB8C9` |
+| `markup.list` | `#EBA9BA` |
+| `markup.table` | `#D0D6DE` |
+| `meta.separator` | `#ACB8C9` |
+| `token.info-token` | `#A9C8EF` |
+| `token.warn-token` | `#E4C38D` |
+| `token.error-token` | `#F6AAA0` |
+| `token.debug-token` | `#D1B4DE` |
+| `support.type.property-name.json` | `#B2CBE9` |
+| `background` | `#303847` |
+| `foreground` | `#D0D6DE` |
+| `cursor` | `#E09AAD` |
+| `cursorAccent` | `#303847` |
+| `selectionBackground` | `#5A3C50` |
+| `selectionForeground` | `#D7DCE3` |
+| `black` | `#ACB8C9` |
+| `red` | `#F6AAA0` |
+| `green` | `#A4D4B2` |
+| `yellow` | `#E4C38D` |
+| `blue` | `#A9C8EF` |
+| `magenta` | `#D1B4DE` |
+| `cyan` | `#9DD1D3` |
+| `white` | `#D0D6DE` |
+| `brightBlack` | `#B8C2D1` |
+| `brightRed` | `#F7B6AD` |
+| `brightGreen` | `#B1DABD` |
+| `brightYellow` | `#E8CB9D` |
+| `brightBlue` | `#B5D0F1` |
+| `brightMagenta` | `#D7BEE3` |
+| `brightCyan` | `#ABD7D9` |
+| `brightWhite` | `#D7DCE3` |
+| `bold` | `#D7DCE3` |
 
-### Tab
+## 55 · 藤墨
 
-| Token | 色值 |
+正文 / 底色 7.03:1，次级 / 底色 5.77:1。
+
+| Token | Hex |
 |---|---|
-| `--tab-bar` | `#191D27` |
-| `--tab-active` | `#272E3C` |
-| `--tab-active-foreground` | `#E2E5ED` |
+| `--background` | `#F2EFF5` |
+| `--editor-surface` | `#F2EFF5` |
+| `--foreground` | `#574C64` |
+| `--card` | `#F8F6FA` |
+| `--card-foreground` | `#574C64` |
+| `--popover` | `#F8F6FA` |
+| `--popover-foreground` | `#574C64` |
+| `--primary` | `#765886` |
+| `--primary-foreground` | `#F8F6FA` |
+| `--secondary` | `#F8F6FA` |
+| `--secondary-foreground` | `#574C64` |
+| `--muted` | `#E7E1EF` |
+| `--muted-foreground` | `#64596E` |
+| `--accent` | `#DFD3EA` |
+| `--accent-foreground` | `#4A4155` |
+| `--border` | `#CDC6D6` |
+| `--floating-border` | `#CDC6D6` |
+| `--menu-separator` | `#CDC6D6` |
+| `--input` | `#F8F6FA` |
+| `--ring` | `#765886` |
+| `--chart-1` | `#765886` |
+| `--chart-2` | `#465D87` |
+| `--chart-3` | `#8A552F` |
+| `--chart-4` | `#33695F` |
+| `--chart-5` | `#64596E` |
+| `--sidebar` | `#E7E1EF` |
+| `--sidebar-foreground` | `#574C64` |
+| `--sidebar-primary` | `#765886` |
+| `--sidebar-primary-foreground` | `#F8F6FA` |
+| `--sidebar-accent` | `#DFD3EA` |
+| `--sidebar-accent-foreground` | `#4A4155` |
+| `--sidebar-border` | `#CDC6D6` |
+| `--sidebar-ring` | `#765886` |
+| `--worktree-sidebar` | `#E7E1EF` |
+| `--worktree-sidebar-foreground` | `#574C64` |
+| `--worktree-sidebar-accent` | `#DFD3EA` |
+| `--worktree-sidebar-accent-foreground` | `#4A4155` |
+| `--worktree-sidebar-border` | `#CDC6D6` |
+| `--worktree-sidebar-section-divider` | `#CDC6D6` |
+| `--worktree-sidebar-ring` | `#765886` |
+| `--worktree-sidebar-active` | `#DFD3EA` |
+| `--worktree-sidebar-active-border` | `#765886` |
+| `--host-badge` | `#EDE3EC` |
+| `--host-badge-foreground` | `#765886` |
+| `--tab-bar` | `#E7E1EF` |
+| `--tab-active` | `#F2EFF5` |
+| `--tab-active-foreground` | `#705083` |
+| `--split-divider` | `#CDC6D6` |
+| `--split-divider-hover` | `#765886` |
+| `--chat-user-message` | `#EDE3EC` |
+| `--chat-bold-foreground` | `#4A4155` |
+| `--chat-muted-foreground` | `#64596E` |
+| `--chat-inline-code` | `#EDE3EC` |
+| `--chat-inline-code-foreground` | `#705083` |
+| `--chat-inline-code-border` | `#CDC6D6` |
+| `--chat-code-block` | `#E7E1EF` |
+| `--chat-selection` | `#DFD3EA` |
+| `--chat-selection-foreground` | `#4A4155` |
+| `--text-link` | `#705083` |
+| `--theme-accent-foreground` | `#F8F6FA` |
+| `--editor-selection` | `#DFD3EA` |
+| `--diff-added` | `#356950` |
+| `--diff-added-background` | `#E1E3E6` |
+| `--diff-added-emphasis` | `#D0D7D7` |
+| `--diff-added-gutter` | `#356950` |
+| `--diff-removed` | `#A1474F` |
+| `--diff-removed-background` | `#EBE0E6` |
+| `--diff-removed-emphasis` | `#E4D1D7` |
+| `--diff-removed-gutter` | `#A1474F` |
+| `--git-decoration-added` | `#356950` |
+| `--git-decoration-modified` | `#865B20` |
+| `--git-decoration-deleted` | `#A34850` |
+| `--git-decoration-renamed` | `#416692` |
+| `--git-decoration-untracked` | `#356950` |
+| `--git-decoration-copied` | `#785684` |
+| `--git-decoration-ignored` | `#64596E` |
+| `--tab-inactive` | `#E7E1EF` |
+| `--tab-inactive-foreground` | `#64596E` |
+| `comment` | `#64596E` |
+| `keyword` | `#705083` |
+| `constant.language` | `#83512D` |
+| `string` | `#31665C` |
+| `string.regexp` | `#3C5F88` |
+| `entity.name.function` | `#465D87` |
+| `entity.name.type` | `#71517C` |
+| `entity.name.tag` | `#705083` |
+| `variable` | `#574C64` |
+| `keyword.operator` | `#64596E` |
+| `invalid` | `#96424A` |
+| `invalid.deprecated` | `#7D551E` |
+| `markup.heading` | `#705083` |
+| `markup.bold` | `#4A4155` |
+| `markup.italic` | `#574C64` |
+| `markup.underline.link` | `#705083` |
+| `markup.inserted` | `#34674E` |
+| `markup.deleted` | `#96424A` |
+| `markup.changed` | `#7D551E` |
+| `markup.quote` | `#64596E` |
+| `markup.list` | `#705083` |
+| `markup.table` | `#574C64` |
+| `meta.separator` | `#64596E` |
+| `token.info-token` | `#3C5F88` |
+| `token.warn-token` | `#7D551E` |
+| `token.error-token` | `#96424A` |
+| `token.debug-token` | `#71517C` |
+| `support.type.property-name.json` | `#465D87` |
+| `background` | `#F2EFF5` |
+| `foreground` | `#574C64` |
+| `cursor` | `#765886` |
+| `cursorAccent` | `#F2EFF5` |
+| `selectionBackground` | `#DFD3EA` |
+| `selectionForeground` | `#4A4155` |
+| `black` | `#64596E` |
+| `red` | `#A34850` |
+| `green` | `#356950` |
+| `yellow` | `#865B20` |
+| `blue` | `#416692` |
+| `magenta` | `#785684` |
+| `cyan` | `#2F6B73` |
+| `white` | `#574C64` |
+| `brightBlack` | `#564D5F` |
+| `brightRed` | `#8C3E45` |
+| `brightGreen` | `#2E5A45` |
+| `brightYellow` | `#734E1C` |
+| `brightBlue` | `#38587E` |
+| `brightMagenta` | `#674A72` |
+| `brightCyan` | `#285C63` |
+| `brightWhite` | `#4B4156` |
+| `bold` | `#4A4155` |
 
-### Chat
+## 77 · 晴日共鸣
 
-| Token | 色值 |
+正文 / 底色 6.84:1，次级 / 底色 5.61:1。
+
+| Token | Hex |
 |---|---|
-| `--chat-user-message` | `#3A2C37` |
-| `--chat-bold-foreground` | `#E0E3EC` |
-| `--chat-muted-foreground` | `#97A1B3` |
-| `--chat-inline-code` | `#2A2330` |
-| `--chat-inline-code-foreground` | `#CE97A6` |
-| `--chat-inline-code-border` | `#463342` |
-| `--chat-code-block` | `#20262F` |
-| `--chat-selection` | `#453440` |
-| `--chat-selection-foreground` | `#F4F1F4` |
+| `--background` | `#F7F2E7` |
+| `--editor-surface` | `#F7F2E7` |
+| `--foreground` | `#48574F` |
+| `--card` | `#FBF8F0` |
+| `--card-foreground` | `#48574F` |
+| `--popover` | `#FBF8F0` |
+| `--popover-foreground` | `#48574F` |
+| `--primary` | `#357568` |
+| `--primary-foreground` | `#FBF8F0` |
+| `--secondary` | `#FBF8F0` |
+| `--secondary-foreground` | `#48574F` |
+| `--muted` | `#E5EDE4` |
+| `--muted-foreground` | `#58635B` |
+| `--accent` | `#CBE2D6` |
+| `--accent-foreground` | `#3D4A43` |
+| `--border` | `#C9D2C9` |
+| `--floating-border` | `#C9D2C9` |
+| `--menu-separator` | `#C9D2C9` |
+| `--input` | `#FBF8F0` |
+| `--ring` | `#B0662B` |
+| `--chart-1` | `#357568` |
+| `--chart-2` | `#82552B` |
+| `--chart-3` | `#945127` |
+| `--chart-4` | `#386B50` |
+| `--chart-5` | `#58635B` |
+| `--sidebar` | `#E5EDE4` |
+| `--sidebar-foreground` | `#48574F` |
+| `--sidebar-primary` | `#357568` |
+| `--sidebar-primary-foreground` | `#FBF8F0` |
+| `--sidebar-accent` | `#CBE2D6` |
+| `--sidebar-accent-foreground` | `#3D4A43` |
+| `--sidebar-border` | `#C9D2C9` |
+| `--sidebar-ring` | `#B0662B` |
+| `--worktree-sidebar` | `#E5EDE4` |
+| `--worktree-sidebar-foreground` | `#48574F` |
+| `--worktree-sidebar-accent` | `#CBE2D6` |
+| `--worktree-sidebar-accent-foreground` | `#3D4A43` |
+| `--worktree-sidebar-border` | `#C9D2C9` |
+| `--worktree-sidebar-section-divider` | `#C9D2C9` |
+| `--worktree-sidebar-ring` | `#B0662B` |
+| `--worktree-sidebar-active` | `#CBE2D6` |
+| `--worktree-sidebar-active-border` | `#B0662B` |
+| `--host-badge` | `#F3E4CA` |
+| `--host-badge-foreground` | `#945624` |
+| `--tab-bar` | `#E5EDE4` |
+| `--tab-active` | `#F7F2E7` |
+| `--tab-active-foreground` | `#2D6A5E` |
+| `--split-divider` | `#C9D2C9` |
+| `--split-divider-hover` | `#B0662B` |
+| `--chat-user-message` | `#F3E4CA` |
+| `--chat-bold-foreground` | `#3D4A43` |
+| `--chat-muted-foreground` | `#58635B` |
+| `--chat-inline-code` | `#F3E4CA` |
+| `--chat-inline-code-foreground` | `#2D6A5E` |
+| `--chat-inline-code-border` | `#C9D2C9` |
+| `--chat-code-block` | `#E5EDE4` |
+| `--chat-selection` | `#CBE2D6` |
+| `--chat-selection-foreground` | `#3D4A43` |
+| `--text-link` | `#2D6A5E` |
+| `--theme-accent-foreground` | `#FBF8F0` |
+| `--editor-selection` | `#CBE2D6` |
+| `--diff-added` | `#356950` |
+| `--diff-added-background` | `#E6E6D9` |
+| `--diff-added-emphasis` | `#D4D9CC` |
+| `--diff-added-gutter` | `#356950` |
+| `--diff-removed` | `#A34850` |
+| `--diff-removed-background` | `#EFE3D9` |
+| `--diff-removed-emphasis` | `#E8D3CC` |
+| `--diff-removed-gutter` | `#A34850` |
+| `--git-decoration-added` | `#356950` |
+| `--git-decoration-modified` | `#865B20` |
+| `--git-decoration-deleted` | `#A34850` |
+| `--git-decoration-renamed` | `#416692` |
+| `--git-decoration-untracked` | `#356950` |
+| `--git-decoration-copied` | `#785684` |
+| `--git-decoration-ignored` | `#58635B` |
+| `--tab-inactive` | `#E5EDE4` |
+| `--tab-inactive-foreground` | `#58635B` |
+| `comment` | `#58635B` |
+| `keyword` | `#2D6A5E` |
+| `constant.language` | `#914F26` |
+| `string` | `#376A4F` |
+| `string.regexp` | `#3E628C` |
+| `entity.name.function` | `#82552B` |
+| `entity.name.type` | `#765481` |
+| `entity.name.tag` | `#2D6A5E` |
+| `variable` | `#48574F` |
+| `keyword.operator` | `#58635B` |
+| `invalid` | `#9C454D` |
+| `invalid.deprecated` | `#82581F` |
+| `markup.heading` | `#2D6A5E` |
+| `markup.bold` | `#3D4A43` |
+| `markup.italic` | `#48574F` |
+| `markup.underline.link` | `#2D6A5E` |
+| `markup.inserted` | `#356950` |
+| `markup.deleted` | `#9C454D` |
+| `markup.changed` | `#82581F` |
+| `markup.quote` | `#58635B` |
+| `markup.list` | `#2D6A5E` |
+| `markup.table` | `#48574F` |
+| `meta.separator` | `#58635B` |
+| `token.info-token` | `#3E628C` |
+| `token.warn-token` | `#82581F` |
+| `token.error-token` | `#9C454D` |
+| `token.debug-token` | `#765481` |
+| `support.type.property-name.json` | `#82552B` |
+| `background` | `#F7F2E7` |
+| `foreground` | `#48574F` |
+| `cursor` | `#A05D27` |
+| `cursorAccent` | `#F7F2E7` |
+| `selectionBackground` | `#CBE2D6` |
+| `selectionForeground` | `#3D4A43` |
+| `black` | `#58635B` |
+| `red` | `#A34850` |
+| `green` | `#356950` |
+| `yellow` | `#865B20` |
+| `blue` | `#416692` |
+| `magenta` | `#785684` |
+| `cyan` | `#2F6B73` |
+| `white` | `#48574F` |
+| `brightBlack` | `#4C554E` |
+| `brightRed` | `#8C3E45` |
+| `brightGreen` | `#2E5A45` |
+| `brightYellow` | `#734E1C` |
+| `brightBlue` | `#38587E` |
+| `brightMagenta` | `#674A72` |
+| `brightCyan` | `#285C63` |
+| `brightWhite` | `#3E4B44` |
+| `bold` | `#3D4A43` |
 
-### Git / Diff
+## 伯恩 · 报表纸
 
-| Token | 色值 |
+正文 / 底色 7.69:1，次级 / 底色 5.54:1。
+
+| Token | Hex |
 |---|---|
-| `--diff-added` | `#80A99A` |
-| `--diff-added-background` | `#223028` |
-| `--diff-added-emphasis` | `#2C3D33` |
-| `--diff-added-gutter` | `#80A99A` |
-| `--diff-removed` | `#E07880` |
-| `--diff-removed-background` | `#2E2530` |
-| `--diff-removed-emphasis` | `#3C2F3A` |
-| `--diff-removed-gutter` | `#E07880` |
-| `--git-decoration-added` | `#80A99A` |
-| `--git-decoration-modified` | `#C5A477` |
-| `--git-decoration-deleted` | `#E07880` |
-| `--git-decoration-renamed` | `#87A5CA` |
-| `--git-decoration-untracked` | `#80A99A` |
-| `--git-decoration-copied` | `#B98ACB` |
-| `--git-decoration-ignored` | `#6A7386` |
-
-### Chart
-
-| Token | 色值 |
-|---|---|
-| `--chart-1` | `#C58A9A` |
-| `--chart-2` | `#87A5CA` |
-| `--chart-3` | `#C5A477` |
-| `--chart-4` | `#80A99A` |
-| `--chart-5` | `#B98ACB` |
-
-### Badge
-
-| Token | 色值 |
-|---|---|
-| `--host-badge` | `#3A2D37` |
-| `--host-badge-foreground` | `#D8A3B2` |
-
-### Split
-
-| Token | 色值 |
-|---|---|
-| `--split-divider` | `#262D3A` |
-| `--split-divider-hover` | `#3A4354` |
-
-### 对比度（相对 `--background`）
-
-| 用途 | Token | 值 | 对比度 |
-|---|---|---|---|
-| 正文 | `--foreground` | `#D4D8E2` | 11.29 : 1 |
-| 次级文字 | `--muted-foreground` | `#97A1B3` | 6.19 : 1 |
-| 链接 | `--text-link` | `#BD8798` | 5.43 : 1 |
-| 侧栏文字 | `--sidebar-foreground` | `#C3C9D6` | 9.70 : 1 |
-| 主按钮文字 / 填充 | `--primary-foreground` on `--primary` | `#F6ECEE` | 4.94 : 1 |
-
-### 终端 ANSI
-
-| Key | 色值 |
-|---|---|
-| `background` | `#1C212C` |
-| `foreground` | `#C9CEDA` |
-| `cursor` | `#C58A9A` |
-| `cursorAccent` | `#1C212C` |
-| `selectionBackground` | `#343B4C` |
-| `selectionForeground` | `#F2F4F8` |
-| `black` | `#2B3242` |
-| `red` | `#E06C75` |
-| `green` | `#7FB58A` |
-| `yellow` | `#C9A86A` |
-| `blue` | `#82A7D6` |
-| `magenta` | `#B98ACB` |
-| `cyan` | `#6FB0A6` |
-| `white` | `#C9CEDA` |
-| `brightBlack` | `#6A7386` |
-| `brightRed` | `#EC8089` |
-| `brightGreen` | `#95C69E` |
-| `brightYellow` | `#D9BC82` |
-| `brightBlue` | `#97BAE2` |
-| `brightMagenta` | `#C99CDA` |
-| `brightCyan` | `#84C4B9` |
-| `brightWhite` | `#F0F2F7` |
-| `bold` | `#F0F2F7` |
-
-
----
-
-## 77 · Sunny Resonance（浅色）
-
-- 文件：`themes/sunny-resonance-77.json`, `terminal/sunny-resonance-77.json`
-- `base`: **light**
-- `--background`: `#F8F6EF`
-
-### Core
-
-| Token | 色值 |
-|---|---|
-| `--background` | `#F8F6EF` |
-| `--editor-surface` | `#FCFBF6` |
-| `--foreground` | `#30443F` |
-| `--card` | `#FFFFFF` |
-| `--card-foreground` | `#30443F` |
-| `--popover` | `#FFFFFF` |
-| `--popover-foreground` | `#30443F` |
-| `--primary` | `#3A7769` |
-| `--primary-foreground` | `#F8FBF7` |
-| `--secondary` | `#E9EFE8` |
-| `--secondary-foreground` | `#30443F` |
-| `--muted` | `#E7EDEA` |
-| `--muted-foreground` | `#5E6E68` |
-| `--accent` | `#D7E5DC` |
-| `--accent-foreground` | `#223430` |
-| `--border` | `#D0DDD4` |
-| `--floating-border` | `#BECFC5` |
-| `--menu-separator` | `#E1E9E3` |
-| `--input` | `#FFFFFF` |
-| `--ring` | `#71B6A1` |
-| `--text-link` | `#2F6659` |
-| `--theme-accent-foreground` | `#F8FBF7` |
-| `--editor-selection` | `#CEE4D9` |
-
-### Sidebar
-
-| Token | 色值 |
-|---|---|
-| `--sidebar` | `#E9EFE8` |
-| `--sidebar-foreground` | `#30443F` |
-| `--sidebar-primary` | `#3A7769` |
-| `--sidebar-primary-foreground` | `#F8FBF7` |
-| `--sidebar-accent` | `#D7E5DC` |
-| `--sidebar-accent-foreground` | `#223430` |
-| `--sidebar-border` | `#D0DDD4` |
-| `--sidebar-ring` | `#71B6A1` |
-
-### Worktree sidebar
-
-| Token | 色值 |
-|---|---|
-| `--worktree-sidebar` | `#E9EFE8` |
-| `--worktree-sidebar-foreground` | `#30443F` |
-| `--worktree-sidebar-accent` | `#D7E5DC` |
-| `--worktree-sidebar-accent-foreground` | `#223430` |
-| `--worktree-sidebar-border` | `#D0DDD4` |
-| `--worktree-sidebar-section-divider` | `#D6E1DA` |
-| `--worktree-sidebar-ring` | `#71B6A1` |
-| `--worktree-sidebar-active` | `#B87B39` |
-| `--worktree-sidebar-active-border` | `#D0DDD4` |
-
-### Tab
-
-| Token | 色值 |
-|---|---|
-| `--tab-bar` | `#F1F3EC` |
-| `--tab-active` | `#FFFFFF` |
-| `--tab-active-foreground` | `#30443F` |
-
-### Chat
-
-| Token | 色值 |
-|---|---|
-| `--chat-user-message` | `#E4EFE9` |
-| `--chat-bold-foreground` | `#223430` |
-| `--chat-muted-foreground` | `#5E6E68` |
-| `--chat-inline-code` | `#EFF3EC` |
-| `--chat-inline-code-foreground` | `#356F62` |
-| `--chat-inline-code-border` | `#D6E1DA` |
-| `--chat-code-block` | `#F1F4EC` |
-| `--chat-selection` | `#CEE4D9` |
-| `--chat-selection-foreground` | `#223430` |
-
-### Git / Diff
-
-| Token | 色值 |
-|---|---|
-| `--diff-added` | `#2E6B57` |
-| `--diff-added-background` | `#E4EDE6` |
-| `--diff-added-emphasis` | `#D3E3D8` |
-| `--diff-added-gutter` | `#2E6B57` |
-| `--diff-removed` | `#A8454B` |
-| `--diff-removed-background` | `#F4E3E2` |
-| `--diff-removed-emphasis` | `#ECCFCE` |
-| `--diff-removed-gutter` | `#A8454B` |
-| `--git-decoration-added` | `#2E6B57` |
-| `--git-decoration-modified` | `#8F5A1C` |
-| `--git-decoration-deleted` | `#B84F55` |
-| `--git-decoration-renamed` | `#3A6EA5` |
-| `--git-decoration-untracked` | `#3A7769` |
-| `--git-decoration-copied` | `#6F4E9E` |
-| `--git-decoration-ignored` | `#8A9A93` |
-
-### Chart
-
-| Token | 色值 |
-|---|---|
-| `--chart-1` | `#478E80` |
-| `--chart-2` | `#E5AC63` |
-| `--chart-3` | `#6F4E9E` |
-| `--chart-4` | `#B84F55` |
-| `--chart-5` | `#3A6EA5` |
-
-### Badge
-
-| Token | 色值 |
-|---|---|
-| `--host-badge` | `#FBEEDB` |
-| `--host-badge-foreground` | `#8A561A` |
-
-### Split
-
-| Token | 色值 |
-|---|---|
-| `--split-divider` | `#E1E9E3` |
-| `--split-divider-hover` | `#C6D6CD` |
-
-### 对比度（相对 `--background`）
-
-| 用途 | Token | 值 | 对比度 |
-|---|---|---|---|
-| 正文 | `--foreground` | `#30443F` | 9.59 : 1 |
-| 次级文字 | `--muted-foreground` | `#5E6E68` | 4.97 : 1 |
-| 链接 | `--text-link` | `#2F6659` | 6.13 : 1 |
-| 侧栏文字 | `--sidebar-foreground` | `#30443F` | 9.59 : 1 |
-| 主按钮文字 / 填充 | `--primary-foreground` on `--primary` | `#F8FBF7` | 5.01 : 1 |
-
-### 终端 ANSI
-
-| Key | 色值 |
-|---|---|
-| `background` | `#FBFAF4` |
-| `foreground` | `#2E4038` |
-| `cursor` | `#3A7769` |
-| `cursorAccent` | `#FBFAF4` |
-| `selectionBackground` | `#CEE4D9` |
-| `selectionForeground` | `#223430` |
-| `black` | `#5E6E68` |
-| `red` | `#B24A50` |
-| `green` | `#356F60` |
-| `yellow` | `#8F5A1C` |
-| `blue` | `#3A6EA5` |
-| `magenta` | `#6F4E9E` |
-| `cyan` | `#2F7F72` |
-| `white` | `#8A9A93` |
-| `brightBlack` | `#748781` |
-| `brightRed` | `#9C3F45` |
-| `brightGreen` | `#2C6156` |
-| `brightYellow` | `#7D4E15` |
-| `brightBlue` | `#2F5C8E` |
-| `brightMagenta` | `#5E4A85` |
-| `brightCyan` | `#286B60` |
-| `brightWhite` | `#2E4038` |
-| `bold` | `#223430` |
+| `--background` | `#F5FBF8` |
+| `--editor-surface` | `#F5FBF8` |
+| `--foreground` | `#505050` |
+| `--card` | `#F7FCFA` |
+| `--card-foreground` | `#505050` |
+| `--popover` | `#F7FCFA` |
+| `--popover-foreground` | `#505050` |
+| `--primary` | `#00A251` |
+| `--primary-foreground` | `#000000` |
+| `--secondary` | `#F7FCFA` |
+| `--secondary-foreground` | `#505050` |
+| `--muted` | `#E6F6ED` |
+| `--muted-foreground` | `#656569` |
+| `--accent` | `#CCECDC` |
+| `--accent-foreground` | `#444444` |
+| `--border` | `#DCDDDD` |
+| `--floating-border` | `#DCDDDD` |
+| `--menu-separator` | `#DCDDDD` |
+| `--input` | `#F7FCFA` |
+| `--ring` | `#0A8842` |
+| `--chart-1` | `#00A251` |
+| `--chart-2` | `#0A8842` |
+| `--chart-3` | `#44C069` |
+| `--chart-4` | `#919196` |
+| `--chart-5` | `#7AD78A` |
+| `--sidebar` | `#E6F6ED` |
+| `--sidebar-foreground` | `#505050` |
+| `--sidebar-primary` | `#00A251` |
+| `--sidebar-primary-foreground` | `#000000` |
+| `--sidebar-accent` | `#CCECDC` |
+| `--sidebar-accent-foreground` | `#444444` |
+| `--sidebar-border` | `#DCDDDD` |
+| `--sidebar-ring` | `#0A8842` |
+| `--worktree-sidebar` | `#E6F6ED` |
+| `--worktree-sidebar-foreground` | `#505050` |
+| `--worktree-sidebar-accent` | `#CCECDC` |
+| `--worktree-sidebar-accent-foreground` | `#444444` |
+| `--worktree-sidebar-border` | `#DCDDDD` |
+| `--worktree-sidebar-section-divider` | `#DCDDDD` |
+| `--worktree-sidebar-ring` | `#0A8842` |
+| `--worktree-sidebar-active` | `#CCECDC` |
+| `--worktree-sidebar-active-border` | `#0A8842` |
+| `--host-badge` | `#E6F6ED` |
+| `--host-badge-foreground` | `#097E3D` |
+| `--tab-bar` | `#E6F6ED` |
+| `--tab-active` | `#F5FBF8` |
+| `--tab-active-foreground` | `#007041` |
+| `--split-divider` | `#DCDDDD` |
+| `--split-divider-hover` | `#0A8842` |
+| `--chat-user-message` | `#E6F6ED` |
+| `--chat-bold-foreground` | `#444444` |
+| `--chat-muted-foreground` | `#656569` |
+| `--chat-inline-code` | `#E6F6ED` |
+| `--chat-inline-code-foreground` | `#007041` |
+| `--chat-inline-code-border` | `#DCDDDD` |
+| `--chat-code-block` | `#E6F6ED` |
+| `--chat-selection` | `#CCECDC` |
+| `--chat-selection-foreground` | `#444444` |
+| `--text-link` | `#007041` |
+| `--theme-accent-foreground` | `#F7FCFA` |
+| `--editor-selection` | `#CCECDC` |
+| `--diff-added` | `#007041` |
+| `--diff-added-background` | `#DFEEE8` |
+| `--diff-added-emphasis` | `#C9E2D7` |
+| `--diff-added-gutter` | `#007041` |
+| `--diff-removed` | `#B72024` |
+| `--diff-removed-background` | `#EFE7E5` |
+| `--diff-removed-emphasis` | `#EAD4D2` |
+| `--diff-removed-gutter` | `#B72024` |
+| `--git-decoration-added` | `#007041` |
+| `--git-decoration-modified` | `#865B20` |
+| `--git-decoration-deleted` | `#B72024` |
+| `--git-decoration-renamed` | `#174B8E` |
+| `--git-decoration-untracked` | `#007041` |
+| `--git-decoration-copied` | `#59426F` |
+| `--git-decoration-ignored` | `#656569` |
+| `--tab-inactive` | `#E6F6ED` |
+| `--tab-inactive-foreground` | `#656569` |
+| `comment` | `#656569` |
+| `keyword` | `#007041` |
+| `constant.language` | `#59426F` |
+| `string` | `#007041` |
+| `string.regexp` | `#174B8E` |
+| `entity.name.function` | `#174B8E` |
+| `entity.name.type` | `#59426F` |
+| `entity.name.tag` | `#007041` |
+| `variable` | `#505050` |
+| `keyword.operator` | `#656569` |
+| `invalid` | `#B72024` |
+| `invalid.deprecated` | `#865B20` |
+| `markup.heading` | `#007041` |
+| `markup.bold` | `#444444` |
+| `markup.italic` | `#505050` |
+| `markup.underline.link` | `#007041` |
+| `markup.inserted` | `#007041` |
+| `markup.deleted` | `#B72024` |
+| `markup.changed` | `#865B20` |
+| `markup.quote` | `#656569` |
+| `markup.list` | `#007041` |
+| `markup.table` | `#505050` |
+| `meta.separator` | `#656569` |
+| `token.info-token` | `#174B8E` |
+| `token.warn-token` | `#865B20` |
+| `token.error-token` | `#B72024` |
+| `token.debug-token` | `#59426F` |
+| `support.type.property-name.json` | `#174B8E` |
+| `background` | `#F5FBF8` |
+| `foreground` | `#505050` |
+| `cursor` | `#0A8440` |
+| `cursorAccent` | `#F5FBF8` |
+| `selectionBackground` | `#CCECDC` |
+| `selectionForeground` | `#444444` |
+| `black` | `#656569` |
+| `red` | `#B72024` |
+| `green` | `#007041` |
+| `yellow` | `#865B20` |
+| `blue` | `#174B8E` |
+| `magenta` | `#59426F` |
+| `cyan` | `#2F6B73` |
+| `white` | `#505050` |
+| `brightBlack` | `#57575A` |
+| `brightRed` | `#9D1C1F` |
+| `brightGreen` | `#006038` |
+| `brightYellow` | `#734E1C` |
+| `brightBlue` | `#14407A` |
+| `brightMagenta` | `#4D395F` |
+| `brightCyan` | `#285C63` |
+| `brightWhite` | `#454545` |
+| `bold` | `#444444` |
