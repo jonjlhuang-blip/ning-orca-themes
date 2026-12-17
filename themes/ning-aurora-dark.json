@@ -89,7 +89,7 @@
         "string.quoted.docstring.multi"
       ],
       "settings": {
-        "foreground": "#8E98A7",
+        "foreground": "#9EA8B7",
         "fontStyle": "italic"
       }
     },

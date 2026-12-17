@@ -4,7 +4,7 @@
   "name": "Ning Themes for Orca",
   "version": "2.1.0",
   "execution": "data",
-  "description": "Eight reading palettes, six matching terminal colors. Data only.",
+  "description": "Eight reading palettes with matching terminal colors. Data only.",
   "license": "MIT",
   "repository": "https://github.com/jonjlhuang-blip/ning-orca-themes",
   "engines": {
@@ -83,6 +83,16 @@
         "id": "biel-paper",
         "title": "伯恩 · 报表纸",
         "path": "terminal/biel-paper.json"
+      },
+      {
+        "id": "ning-aurora-light",
+        "title": "宁宁 · Aurora 晨雾",
+        "path": "terminal/ning-aurora-light.json"
+      },
+      {
+        "id": "ning-aurora-dark",
+        "title": "宁宁 · Aurora 暮色",
+        "path": "terminal/ning-aurora-dark.json"
       }
     ]
   },
