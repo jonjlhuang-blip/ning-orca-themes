@@ -1,8 +1,10 @@
-# Ning Themes · Orca 2.0 主题包
+# Ning Themes · Orca 2.1 主题包
 
-一次安装，六套应用主题与同名终端配色。适配 Orca 1.4.309 起，纯数据、无权限、无运行时依赖。
+一次安装，八套应用主题与六套同名终端配色。适配 Orca 1.4.309 起，纯数据、无权限、无运行时依赖。
 
 设置 → 插件 → 添加插件 → Git URL，粘贴 `https://github.com/jonjlhuang-blip/ning-orca-themes`。已安装旧版可直接更新。设置 → 外观，按明暗模式选择主题，终端也选择同名配色。33 和 77 沿用原 ID。
+
+新增：**宁宁 · Aurora 晨雾（浅色）** 与 **宁宁 · Aurora 暮色（深色）**，参考 ArcMD 的低饱和空间色彩设计。Aurora 暂无独立终端配色。以下样张为原六套主题。
 
 ![六套配色样张，非实机截图](docs/shots/compare.png)
 
