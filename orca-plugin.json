@@ -2,9 +2,9 @@
   "manifestVersion": 2,
   "id": "ning-orca-themes",
   "name": "Ning Themes for Orca",
-  "version": "2.1.0",
+  "version": "2.2.0-beta.1",
   "execution": "data",
-  "description": "Eight reading palettes with matching terminal colors. Data only.",
+  "description": "Ten app and terminal themes, including Aurora Atmosphere previews.",
   "license": "MIT",
   "repository": "https://github.com/jonjlhuang-blip/ning-orca-themes",
   "engines": {
@@ -51,6 +51,16 @@
         "id": "ning-aurora-dark",
         "title": "宁宁 · Aurora 暮色",
         "path": "themes/ning-aurora-dark.json"
+      },
+      {
+        "id": "ning-aurora-atmosphere-light",
+        "title": "宁宁 · Aurora V2 晨雾",
+        "path": "themes/ning-aurora-atmosphere-light.json"
+      },
+      {
+        "id": "ning-aurora-atmosphere-dark",
+        "title": "宁宁 · Aurora V2 暮色",
+        "path": "themes/ning-aurora-atmosphere-dark.json"
       }
     ],
     "terminalThemes": [
@@ -93,6 +103,16 @@
         "id": "ning-aurora-dark",
         "title": "宁宁 · Aurora 暮色",
         "path": "terminal/ning-aurora-dark.json"
+      },
+      {
+        "id": "ning-aurora-atmosphere-light",
+        "title": "宁宁 · Aurora V2 晨雾",
+        "path": "terminal/ning-aurora-atmosphere-light.json"
+      },
+      {
+        "id": "ning-aurora-atmosphere-dark",
+        "title": "宁宁 · Aurora V2 暮色",
+        "path": "terminal/ning-aurora-atmosphere-dark.json"
       }
     ]
   },

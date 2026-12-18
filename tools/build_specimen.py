@@ -88,10 +88,10 @@ def proof(title, theme, terminal):
 manifest = read('orca-plugin.json')['contributes']
 apps = manifest['themes']
 terms = {item['id']: item for item in manifest['terminalThemes']}
-assert len(apps) == len(terms) == len(set(i['id'] for i in apps)) == 8
+assert len(apps) == len(terms) == len(set(i['id'] for i in apps))
 rows = (len(apps) + 1) // 2
 sheet = Image.new('RGB', (1360, 16 + rows * 346), '#C9CACB')
-doc = ['# 八套配色 · sRGB', '', '按顺序列出应用、语法和终端色值。']
+doc = ['# 配色 · sRGB', '', '按顺序列出应用、语法和终端色值。']
 for i, item in enumerate(apps):
     key, title = item['id'], item['title']
     theme, term = read(item['path']), read(terms[key]['path'])
